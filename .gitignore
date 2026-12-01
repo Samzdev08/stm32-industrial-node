@@ -1,0 +1,28 @@
+# Build
+build/
+Debug/
+Release/
+*.o
+*.d
+*.elf
+*.bin
+*.hex
+*.map
+*.su
+*.list
+
+# IDE
+.vscode/
+.idea/
+.settings/
+*.launch
+
+# Python / dashboard
+__pycache__/
+*.pyc
+.venv/
+node_modules/
+
+# OS
+.DS_Store
+Thumbs.db
